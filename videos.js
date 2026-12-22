@@ -16,13 +16,14 @@ window.SHOWREEL = { file: "", cover: "", title: "Showreel" };
 
 window.VIDEOS = [
   { file: "ten-minutes-a-day.mp4", cover: "ten-minutes-a-day.jpg", title: "10 minutes a day", type: "Product promo" },
-  { file: "growth-lives-in-discomfort.mp4", cover: "growth-lives-in-discomfort.jpg", title: "Growth lives in discomfort", type: "Talking-head Reel" },
-  { file: "panel-q2.mp4", cover: "panel-q2.jpg", title: "Education panel", type: "Event highlight" },
   { file: "chest-press-fix.mp4", cover: "chest-press-fix.jpg", title: "Chest press fix", type: "Fitness tutorial" },
   { file: "qa-different-from-school.mp4", cover: "qa-different-from-school.jpg", title: "What do you do differently from school?", type: "Q&A Reel" },
   { file: "reflection.mp4", cover: "reflection.jpg", title: "Learning is a journey", type: "Brand story" },
   { file: "qa-before-year-ends.mp4", cover: "qa-before-year-ends.jpg", title: "Before the year ends", type: "Q&A Reel" },
   { file: "pie-chart-bar-graph.mp4", cover: "pie-chart-bar-graph.jpg", title: "Pie chart + bar graph", type: "Motion graphics lesson" },
+  { file: "edutech-asia.mp4", cover: "edutech-asia.jpg", title: "Kahoot! at EDUtech Asia", type: "Event recap" },
+  { file: "new-colours.mp4", cover: "new-colours.jpg", title: "New colours just landed", type: "Motion graphics sample" },
+  { file: "name-engraving.mp4", cover: "name-engraving.jpg", title: "Put your name on it", type: "Motion graphics sample" },
   // HIDDEN until consent is confirmed (shows a student's face). The files are in
   // /not-published. To show it: move them into /videos and /images, then remove the //.
   // { file: "futsal-interview.mp4", cover: "futsal-interview.jpg", title: "Futsal interview", type: "Interview" },
