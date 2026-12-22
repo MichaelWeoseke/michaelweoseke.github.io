@@ -143,13 +143,6 @@ p { margin: 0; }
 .soon-block p:last-child { color: var(--muted); margin-top: 18px; max-width: 30em; }
 
 /* ---------- About ---------- */
-.about { display: grid; gap: 36px; }
-.photo {
-  aspect-ratio: 4 / 5; width: min(100%, 360px); border-radius: var(--radius);
-  background: var(--surface); border: 1px solid var(--line);
-  display: grid; place-items: center; color: var(--muted);
-  font-size: 13px; letter-spacing: .14em; text-transform: uppercase;
-}
 .about-text p { color: var(--muted); font-size: 17px; max-width: 34em; margin-top: 22px; }
 .about-text h2 + p { margin-top: 28px; }
 
@@ -195,6 +188,5 @@ p { margin: 0; }
 @media (min-width: 960px) {
   .hero { grid-template-columns: 1.4fr 1fr; align-items: center; padding-top: 72px; min-height: calc(100vh - 64px); }
   .hero-reel { justify-self: end; }
-  .about { grid-template-columns: 1fr 1.4fr; align-items: start; gap: 64px; }
   .grid { grid-template-columns: repeat(4, 1fr); }
 }
